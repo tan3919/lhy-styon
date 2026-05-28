@@ -1,0 +1,13 @@
+spring:
+  cloud:
+    nacos:
+      server-addr: 192.168.100.128:8848
+      username: nacos
+      password: nacos
+      config:
+        file-extension: yaml
+        group: DEFAULT_GROUP
+      discovery:
+        server-addr: 192.168.100.128:8848
+  config:
+    import: "optional:nacos:lhy-styon-portal-dev.yaml"
